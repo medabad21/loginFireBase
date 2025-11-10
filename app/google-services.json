@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "85953689389",
+    "project_id": "loginapp-70afb",
+    "storage_bucket": "loginapp-70afb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85953689389:android:d7a3ba2c1dabccaf4285a4",
+        "android_client_info": {
+          "package_name": "com.example.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK5kU42cqKb7CrAR69fb0sCnRv7j69iDU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
